@@ -1,5 +1,7 @@
+#teste
 #!/bin/bash
 set -e
+
 
 ALUNO_DIR="maquinas/"
 mkdir -p "$ALUNO_DIR/specs" "$ALUNO_DIR/asm" "$ALUNO_DIR/bin"
