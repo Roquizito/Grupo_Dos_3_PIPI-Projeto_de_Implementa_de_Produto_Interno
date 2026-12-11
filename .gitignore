@@ -1,11 +1,17 @@
-# Ignorar dados pesados e executáveis
+﻿# Limpeza de artefatos de build/teste local
 *.csv
 *.bin
+*.exe
 matmul_*
 csv2bin
 bin2csv
+gerar_matriz
+_tmp_*
 
-# Exceções estritas (permitir benchmarks e códigos-fonte)
-!maquinas/**/benchmark_*.csv
+# Exceções: manter codigo-fonte, scripts e resultados da 2a unidade
 !src/*.c
 !src/*.h
+!Maquinas_2un/**/benchmark_*.csv
+!Maquinas_2un/**/resumo*.md
+!Maquinas_2un/**/specs/*
+!Maquinas_2un/**/asm/*
