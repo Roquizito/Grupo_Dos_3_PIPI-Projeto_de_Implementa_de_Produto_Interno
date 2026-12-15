@@ -1,2 +1,2 @@
-Link para o vídeo hospedado no GoogleDrive: 
+Link para o vídeo hospedado no Youtube: 
 https://youtu.be/xgmjBeAdkzI
